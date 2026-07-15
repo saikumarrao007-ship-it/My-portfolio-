@@ -1,0 +1,238 @@
+```html
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>My Premium Digital Marketing Portfolio</title>
+    <!-- FontAwesome CDN for modern vector icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Connecting your custom stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navigation Bar -->
+    <header>
+        <div class="logo">CREATIVE.DM</div>
+        <div class="header-controls">
+            <button id="theme-switch" class="control-btn" title="Theme switch">
+                <i id="theme-icon" class="fa-solid fa-moon"></i>
+            </button>
+            <button onclick="toggleEditor()" class="edit-btn">
+                <i class="fa-solid fa-pen-to-square"></i> Edit Details
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="main-container">
+        
+        <!-- HERO SECTION -->
+        <section class="section-padding">
+            <div class="hero-card">
+                <!-- Profile Image Frame -->
+                <div class="photo-container">
+                    <div class="photo-frame">
+                        <img id="ui-pic" src="" style="display:none;" alt="Profile Picture">
+                        <div id="ui-fallback" class="fallback-icon">
+                            <i class="fa-solid fa-user-astronaut"></i>
+                        </div>
+                    </div>
+                    <label for="pic-file" class="upload-badge">
+                        <i class="fa-solid fa-camera"></i> Upload Photo
+                    </label>
+                    <input type="file" id="pic-file" accept="image/*" style="display:none" onchange="processImage(event)">
+                </div>
+
+                <!-- Bio Specs -->
+                <span class="badge">Digital Marketer</span>
+                <h1 id="ui-name">Aapka Naam</h1>
+                <p id="ui-tagline">Main ek passionate digital marketing expert aur creator hoon jo high-CTR Canva templates aur interactive responsive coding layouts design karta hai.</p>
+
+                <!-- Quick Response CTAs -->
+                <div class="cta-grid">
+                    <a id="ui-wa" href="https://wa.me/919999999999" target="_blank" class="btn-wa">
+                        <i class="fa-brands fa-whatsapp"></i> WhatsApp Chat
+                    </a>
+                    <a id="ui-resume" href="#" target="_blank" class="btn-cv">
+                        <i class="fa-solid fa-file-pdf"></i> Download CV
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SPECIALIST SKILLS -->
+        <section class="section-padding">
+            <h2 class="section-title">My Specialization</h2>
+            <div class="skills-grid">
+                <div class="skill-box">
+                    <div class="skill-icon"><i class="fa-brands fa-canva"></i></div>
+                    <h3>Canva Design</h3>
+                    <p>High CTR ad graphics, branding templates, aur high engaging social posts grids design.</p>
+                </div>
+                <div class="skill-box">
+                    <div class="skill-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                    <h3>Web Strategy</h3>
+                    <p>Responsive, lightning fast custom HTML layouts and conversion targeted landing pages.</p>
+                </div>
+                <div class="skill-box">
+                    <div class="skill-icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <h3>Growth Ads</h3>
+                    <p>Organic growth, audience metrics analysis, dynamic PPC, aur targeted paid ads structures.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS GRID (4 Canva + 1 Web) -->
+        <section id="projects" class="section-padding">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="project-list">
+                
+                <!-- Project 1 (Canva) -->
+                <div class="project-item">
+                    <div class="proj-icon pink"><i class="fa-brands fa-canva"></i></div>
+                    <div class="proj-details">
+                        <h3>Instagram Creative Grid</h3>
+                        <p>Branded social media visual layout templates.</p>
+                    </div>
+                    <a id="ui-p1" href="#" target="_blank" class="proj-action-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+
+                <!-- Project 2 (Canva) -->
+                <div class="project-item">
+                    <div class="proj-icon purple"><i class="fa-brands fa-canva"></i></div>
+                    <div class="proj-details">
+                        <h3>High CTR Ad Banners</h3>
+                        <p>Conversion-optimized paid promotional visual copy.</p>
+                    </div>
+                    <a id="ui-p2" href="#" target="_blank" class="proj-action-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+
+                <!-- Project 3 (Canva) -->
+                <div class="project-item">
+                    <div class="proj-icon cyan"><i class="fa-brands fa-canva"></i></div>
+                    <div class="proj-details">
+                        <h3>Brand Corporate Identity</h3>
+                        <p>Logo mockups and professional branding decks.</p>
+                    </div>
+                    <a id="ui-p3" href="#" target="_blank" class="proj-action-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+
+                <!-- Project 4 (Canva) -->
+                <div class="project-item">
+                    <div class="proj-icon blue"><i class="fa-brands fa-canva"></i></div>
+                    <div class="proj-details">
+                        <h3>Inbound Lead Magnets</h3>
+                        <p>Educational visual brochures & info e-books.</p>
+                    </div>
+                    <a id="ui-p4" href="#" target="_blank" class="proj-action-btn"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+
+                <!-- Project 5 (Custom Website) -->
+                <div class="project-item web-item">
+                    <div class="proj-icon emerald"><i class="fa-solid fa-globe"></i></div>
+                    <div class="proj-details">
+                        <h3>E-Commerce Landing Page</h3>
+                        <p>Live, lightweight, optimized custom website project.</p>
+                    </div>
+                    <a id="ui-pweb" href="#" target="_blank" class="proj-action-btn"><i class="fa-solid fa-link"></i></a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CERTIFICATES & CREDENTIALS -->
+        <section class="section-padding">
+            <h2 class="section-title">Verified Certifications</h2>
+            <div class="cert-list">
+                
+                <!-- Google Certificate -->
+                <div class="cert-card">
+                    <div class="cert-meta">
+                        <h3>Fundamentals of Digital Marketing</h3>
+                        <span class="cert-tag google">Google Digital Academy</span>
+                    </div>
+                    <a id="ui-c1" href="#" target="_blank" class="cert-verify-btn">Verify <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+
+                <!-- Meta Certificate -->
+                <div class="cert-card">
+                    <div class="cert-meta">
+                        <h3>Social Media Marketing Expert</h3>
+                        <span class="cert-tag meta">Meta BluePrint Academy</span>
+                    </div>
+                    <a id="ui-c2" href="#" target="_blank" class="cert-verify-btn">Verify <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Area -->
+    <footer>
+        <div id="ui-email" class="footer-email">Mail: aapkaemail@gmail.com</div>
+        <p class="footer-copyright">© 2026 Creative Marketer. Made with extreme precision.</p>
+    </footer>
+
+    <!-- ================= EDIT DETAILS PANEL (SLIDE-UP DRAWER) ================= -->
+    <div id="modal-panel" class="editor-modal">
+        <div class="editor-content">
+            <div class="editor-header">
+                <h3><i class="fa-solid fa-user-gear"></i> Configure Portfolio</h3>
+                <button onclick="toggleEditor()" class="close-btn">✕</button>
+            </div>
+
+            <!-- Form Fields -->
+            <div class="editor-scroll">
+                <div class="form-group">
+                    <label>Aapka Name</label>
+                    <input id="in-name" type="text" placeholder="Your Name">
+                </div>
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input id="in-email" type="email" placeholder="mail@example.com">
+                </div>
+                <div class="form-group">
+                    <label>Bio / Tagline</label>
+                    <input id="in-tagline" type="text" placeholder="Brief tagline about you...">
+                </div>
+                <div class="form-group">
+                    <label>WhatsApp Number (with country code - Ex: 919999999999)</label>
+                    <input id="in-phone" type="number" placeholder="919999999999">
+                </div>
+                <div class="form-group">
+                    <label>Resume CV Link (Google Drive Link)</label>
+                    <input id="in-resume" type="text" placeholder="https://drive.google.com/...">
+                </div>
+
+                <div class="form-divider pink">Canva Projects Links</div>
+                <div class="form-group"><label>Canva Project 1 Link</label><input id="in-p1" type="text"></div>
+                <div class="form-group"><label>Canva Project 2 Link</label><input id="in-p2" type="text"></div>
+                <div class="form-group"><label>Canva Project 3 Link</label><input id="in-p3" type="text"></div>
+                <div class="form-group"><label>Canva Project 4 Link</label><input id="in-p4" type="text"></div>
+                <div class="form-group"><label>Live Website Link</label><input id="in-pweb" type="text"></div>
+
+                <div class="form-divider purple">Certificates Verification Links</div>
+                <div class="form-group"><label>Google Certificate Link</label><input id="in-c1" type="text"></div>
+                <div class="form-group"><label>Meta Certificate Link</label><input id="in-c2" type="text"></div>
+
+                <button onclick="saveData()" class="save-btn">
+                    <i class="fa-solid fa-cloud-arrow-up"></i> Save & Apply Changes
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Toast Alert -->
+    <div id="toast-box" class="toast">
+        <i class="fa-solid fa-circle-check"></i> Changes Applied Successfully!
+    </div>
+
+    <!-- Script connection at the bottom -->
+    <script src="script.js"></script>
+</body>
+</html>
+
+```
